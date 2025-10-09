@@ -1,0 +1,101 @@
+/* Sección de Mantenimiento */
+
+.u-section-mantenimiento {
+  /* Fondo similar a la primera sección, oscuro y potente */
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/background.jpg'); /* Asume que 'background.jpg' es la imagen de fondo de la sección 1 */
+  background-position: 50% 50%;
+  background-size: cover;
+}
+
+.u-section-mantenimiento .u-sheet-mantenimiento {
+  min-height: 100vh; /* Para que ocupe toda la altura de la ventana */
+  display: flex;
+  align-items: center; /* Centrado vertical */
+  justify-content: center; /* Centrado horizontal */
+  padding: 30px; /* Padding general */
+}
+
+.u-section-mantenimiento .u-group-mantenimiento {
+  width: 700px;
+  max-width: 100%;
+  min-height: 400px;
+  background-color: rgba(25, 24, 24, 0.85); /* Fondo oscuro semitransparente, similar al Header (u-grey-80) */
+  padding: 40px;
+  border-radius: 10px; /* Bordes ligeramente redondeados */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); /* Sombra sutil */
+}
+
+.u-section-mantenimiento .u-container-layout-mantenimiento {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.u-section-mantenimiento .u-text-mantenimiento-title {
+  margin: 0 0 20px;
+  font-size: 4rem;
+  font-weight: 700;
+  color: #ffffff; /* Color de texto principal */
+  letter-spacing: 5px; /* Separación de letras para un look más "studio" */
+  text-transform: uppercase;
+  font-family: 'Brygada 1918', serif; /* Usando la fuente del proyecto */
+}
+
+.u-section-mantenimiento .u-text-mantenimiento-subtitle {
+  margin: 0 0 30px;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #f7b733; /* Un toque de color contrastante si el proyecto lo usa, o simplemente blanco si es monocromático */
+  text-transform: none;
+  font-family: 'Brygada 1918', serif;
+}
+
+.u-section-mantenimiento .u-text-mantenimiento-body {
+  margin: 0 0 20px;
+  font-size: 1.1rem;
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+.u-section-mantenimiento .u-text-mantenimiento-eta {
+  margin: 20px 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Estilos para el botón opcional */
+.u-section-mantenimiento .u-btn-mantenimiento {
+    margin-top: 30px;
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    padding: 10px 40px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.u-section-mantenimiento .u-btn-mantenimiento:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Media Queries para responsividad */
+@media (max-width: 767px) {
+  .u-section-mantenimiento .u-group-mantenimiento {
+    padding: 30px 20px;
+  }
+  .u-section-mantenimiento .u-text-mantenimiento-title {
+    font-size: 2.5rem;
+  }
+  .u-section-mantenimiento .u-text-mantenimiento-subtitle {
+    font-size: 1.4rem;
+  }
+  .u-section-mantenimiento .u-text-mantenimiento-eta {
+    font-size: 1.2rem;
+  }
+}
